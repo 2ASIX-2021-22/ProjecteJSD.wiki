@@ -4,7 +4,7 @@
 
 ![ex1](/Imatges/shodan/ex1.png)
 ![](/Imatges/shodan/ex1.png)
-
+![](https://github.com/2ASIX-2021-22/ProjecteJSD/blob/gh-pages/Imatges/shodan/ex1.png)
 ###### 2.Modifica l'script per a que mostri únicament els noms de domini associats a la Ip i els ports oberts que ha trobat Shodan.
 1. Importar llibreries
 
