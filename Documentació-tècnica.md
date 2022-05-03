@@ -2,7 +2,7 @@
 
 ### [The Harvester](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/TheHarvester)
 
-### [API Shodan]
+### [API Shodan](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/Shodan)
 
 ### [Muntatge Raspberry Pi 4]
 
