@@ -1,7 +1,7 @@
 ## Índex
 
-### [The Harvester](https://2asix-2021-22.github.io/ProjecteJSD/theHarvester)
+### [The Harvester]
 
-### [API Shodan](https://2asix-2021-22.github.io/ProjecteJSD/apishodan)
+### [API Shodan]
 
-### [Muntatge Raspberry Pi 4](https://2asix-2021-22.github.io/ProjecteJSD/muntatgeraspberrypi)
+### [Muntatge Raspberry Pi 4]
