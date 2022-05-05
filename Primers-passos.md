@@ -18,7 +18,7 @@ Un cop descarregat el projecte del github.
 
 Tenim un script al projecte anomenat: **scriptexecuciodocker.sh**
 
-Que fa script?
+Que fa l'script?
 
 * Automatiitza l'actualització del sistema
 `sudo apt update`
