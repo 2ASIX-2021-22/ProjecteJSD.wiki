@@ -1,6 +1,6 @@
 ## Índex
 
-### [Primers Pasos]()
+### [Primers Pasos](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/Primers-pasos)
 
 ### [TheHarvester](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/TheHarvester)
 
