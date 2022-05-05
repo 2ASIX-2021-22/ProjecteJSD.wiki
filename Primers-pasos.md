@@ -5,7 +5,7 @@ Un cop descarregat el projecte del github.
 
 ### API Shodan
 - Crear un compte en [**Shodan**](https://account.shodan.io/login)
-
+-
 
 ### API TheHarvester
 ### API Telegram
