@@ -4,6 +4,10 @@ Un cop descarregat el projecte del github.
 `git clone git@github.com:2ASIX-2021-22/ProjecteJSD.git`
 
 ### API Shodan
+
++ Te
+
+
 ### API TheHarvester
 ### API Telegram
 ### Credentials Osintgram
