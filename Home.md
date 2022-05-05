@@ -1,1 +1,13 @@
-# Presentació
+# Benvingut a la wiki de la documentació tècnica
+
+## Presentació
+
+Benvinguts! Sóm alumnes de 2n ASIX, de l'Institut de l'Ebre, estem cursant el modul de sintesi, on l'objectiu principal és elaborar una aplicació on facilitem eines de ciberseguretat.
+
+Tenim dos tipus de documentació.
+
+La **tècnica** que estarà elaborada a la wiki que ens facilita github.
+La de **usuari**, on tenim una pàgina amb una plantilla wordpress a la branca gh-pages. Que també ens facilita github.
+
+[Manual d'usuari](https://2asix-2021-22.github.io/ProjecteJSD/)
+
