@@ -6,7 +6,7 @@ Un cop descarregat el projecte del github.
 ### API Shodan
 - Crear un compte en [**Shodan**](https://account.shodan.io/login)
 - Un cop creat el compte de shodan, a l'apartat [**Account**](https://account.shodan.io/) està la API de Shodan.
-- Al executar el `main.py` i selecciona la opcio del API Shodan demana la API del compte creat.
+- Al executar el `main.py` i selecciona la opcio del API Shodan ja demana la API del compte creat.
 
 ### API TheHarvester
 
