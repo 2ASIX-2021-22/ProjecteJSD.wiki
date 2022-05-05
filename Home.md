@@ -10,5 +10,6 @@ La **tècnica** que estarà elaborada a la wiki que ens facilita github.
 La de **usuari**, on tenim una pàgina amb una plantilla wordpress a la branca gh-pages. Que també ens facilita github.
 
 [Manual d'usuari](https://2asix-2021-22.github.io/ProjecteJSD/)
+
 [Documentació tècnica](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/Documentaci%C3%B3-t%C3%A8cnica)
 
