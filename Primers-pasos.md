@@ -30,9 +30,25 @@ Crea una imatge de Docker que executara les comandes que conte en el Dockerfile.
 * Utilitza la imatge python 3. `FROM python:3`
 * Crear la carpeta. `RUN mkdir /app`
 * Indica el directori de treball del. `WORKDIR /app`
-* Copia tot el contingut de la carpeta i el pega a la carpeta indicada de la imatge.
-* Actualitza els repositoris.
-* Instal·la els seguents packets.
-* Instal·la les dependencies de l'App.
+* Copia tot el contingut de la carpeta i el pega a la carpeta indicada de la imatge. ``
+* Actualitza els repositoris. `RUN apt update -y`
+* Instal·la els seguents packets. 
+`
+RUN apt install sudo -y
+RUN apt install p7zip-full
+RUN apt install libncurses5-dev
+RUN apt install nmap -y
+RUN apt install python3-nmap -y
+`
+* Instal·la les dependencies de l'App. 
+`
+RUN pip3 install -r requirements.txt
+RUN pip3 install nmap
+RUN pip3 install python3-nmap
+`
+* Executa l'App. `CMD [ "python3", "./main.py" ]`
+
+
+
 
 
