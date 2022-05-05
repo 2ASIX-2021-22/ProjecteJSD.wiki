@@ -1,6 +1,4 @@
-# Benvingut a la wiki de la documentació tècnica
-
-## Presentació
+# Presentació
 
 Benvinguts! Sóm Jamal, Sergi i David alumnes de 2n ASIX, de l'Institut de l'Ebre, estem cursant el modul de sintesi, on l'objectiu principal és elaborar una aplicació on facilitem eines de ciberseguretat.
 
