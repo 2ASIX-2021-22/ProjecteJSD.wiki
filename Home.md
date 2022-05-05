@@ -6,7 +6,7 @@ Benvinguts! Sóm alumnes de 2n ASIX, de l'Institut de l'Ebre, estem cursant el m
 
 Tenim dos tipus de documentació.
 
-La ** documentació tècnica** que estarà elaborada a la wiki que ens facilita github.
+La **documentació tècnica** que estarà elaborada a la wiki que ens facilita github.
 
 [Documentació tècnica](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/Documentaci%C3%B3-t%C3%A8cnica)
 
