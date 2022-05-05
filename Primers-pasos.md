@@ -44,13 +44,12 @@ Crea una imatge de Docker que executara les comandes que conte en el Dockerfile.
 
 `RUN apt install python3-nmap -y`
 * Instal·la les dependencies de l'App. 
-`
-RUN pip3 install -r requirements.txt
 
-RUN pip3 install nmap
+`RUN pip3 install -r requirements.txt`
 
-RUN pip3 install python3-nmap
-`
+`RUN pip3 install nmap`
+
+`RUN pip3 install python3-nmap`
 * Executa l'App. `CMD [ "python3", "./main.py" ]`
 
 
