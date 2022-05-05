@@ -1,6 +1,8 @@
 ## Índex
 
-### [The Harvester](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/TheHarvester)
+### [Primers Pasos]()
+
+### [TheHarvester](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/TheHarvester)
 
 ### [API Shodan](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/Shodan)
 
