@@ -3,10 +3,10 @@
 Un cop descarregat el projecte del github.
 `git clone git@github.com:2ASIX-2021-22/ProjecteJSD.git`
 
-#### API de Shodan
-#### API Keys de TheHarvester
-#### Id del Bot_Telegram
-#### Compte per al Osintgram
+### API de Shodan
+### API Keys de TheHarvester
+### Id del Bot_Telegram
+### Compte per al Osintgram
 
 
 ### Automatització de instal·lació de recursos
