@@ -8,6 +8,6 @@
 
 ### [Muntatge Raspberry Pi 4](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/Muntatge-RaspBerry)
 
-### [Bot de Telegram]()
+### [Bot de Telegram](https://github.com/2ASIX-2021-22/ProjecteJSD/wiki/Bot-de-Telegram)
 
 
