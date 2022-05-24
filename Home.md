@@ -1,6 +1,6 @@
 # Presentació
 
-Benvinguts! Sóm **Jamal**, **Sergi** i **David** alumnes de 2n d'ASIX, de l'Institut de l'Ebre, estem cursant el modul de sintesi, on l'objectiu principal és elaborar una aplicació on facilitem eines de ciberseguretat.
+Benvinguts! Sóm **Jamal**, **Sergi** i **David** alumnes de 2n d'ASIX, de l'Institut de l'Ebre, estem cursant el modul de síntesi, on l'objectiu principal és elaborar una aplicació on facilitem eines de ciberseguretat.
 
 ![projecte_jsd](https://user-images.githubusercontent.com/92753159/167023398-898bbb1a-83ec-486f-aa60-d8465bc16299.png)
 
